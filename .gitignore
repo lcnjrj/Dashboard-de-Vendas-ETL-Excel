@@ -1,0 +1,15 @@
+# Ambientes Virtuais
+venv/
+env/
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Arquivos de Sistema
+.DS_Store
+
+# Arquivos de Dados (Opcional: Geralmente não subimos dados reais de clientes, apenas modelos)
+# Se quiser subir a base de exemplo, deixe comentado com #
+# base.xlsx
