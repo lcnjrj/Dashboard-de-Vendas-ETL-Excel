@@ -31,9 +31,9 @@ Utilizei o **Google Gemini** como ferramenta.  Através de engenharia de prompt 
 --->
 ### 🕵️‍♂️ Auditoria de Qualidade de Dados (Data QA)
 
-Durante a fase de análise exploratória, identifiquei um desafio interessante: visualmente, a base de dados bruta parecia conter **apenas o plano Ultimate**.
+Durante a fase de análise exploratória, identifiquei um algo interessante: visualmente, a base de dados bruta parecia conter **apenas o plano Ultimate**.
 
-Isso gerou uma hipótese de viés nos dados. Utilizando Python (`pandas.value_counts()`) para investigar a fundo, descobri que se tratava de uma ilusão visual causada pela ordenação original do Excel (baseada em valor monetário) e pelo preenchimento denso das colunas do plano Ultimate.
+Isso gerou uma hipótese de viés nos dados. Utilizando Python (`pandas.value_counts()`) para investigar a fundo, descobri que se tratava de uma ilusão visual causada pela ordenação original do Excel e pelo preenchimento denso das colunas do plano Ultimate.
 
 O script revelou a verdadeira distribuição equilibrada da base (295 registros):
 * **Core:** 101 assinaturas (~34%)
