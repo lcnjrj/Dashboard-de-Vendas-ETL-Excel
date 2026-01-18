@@ -25,9 +25,31 @@ Utilizei o **Google Gemini** como ferramenta.  Através de engenharia de prompt 
 3.  **Iteração 3:** Inclusão de lógicas complexas (Faturamento vs. Volume).
 4.  **Versão Final:** Adição de **Timeline (Time Series)** para trazer realismo à análise de crescimento.
 
-**Resultado:** O que levava horas no Excel manual agora é gerado em **minutos** pelo script.
+**Resultado:** O que levava horas no Excel manual agora é gerado em **minutos** pelo script./
 
----
+--->
+### 🕵️‍♂️ Auditoria de Qualidade de Dados (Data QA)
+
+Durante a fase de análise exploratória, identifiquei um desafio interessante: visualmente, a base de dados bruta parecia conter **apenas o plano Ultimate**.
+
+Isso gerou uma hipótese de viés nos dados. Utilizando Python (`pandas.value_counts()`) para investigar a fundo, descobri que se tratava de uma ilusão visual causada pela ordenação original do Excel (baseada em valor monetário) e pelo preenchimento denso das colunas do plano Ultimate.
+
+O script revelou a verdadeira distribuição equilibrada da base (295 registros):
+* **Core:** 101 assinaturas (~34%)
+* **Ultimate:** 98 assinaturas (~33%)
+* **Standard:** 96 assinaturas (~33%)
+
+**📍 Prova de Dados (Coordenadas para Validação):**
+Para garantir a integridade do relatório, o script mapeou as coordenadas exatas onde os planos de menor valor estavam "escondidos" entre os registros Ultimate na planilha bruta (`base.xlsx`):
+
+| Linha Excel | Assinante | Plano | Valor |
+| :--- | :--- | :--- | :--- |
+| **3** | Maria Oliveira | **Core** | R$ 5,00 |
+| **4** | Lucas Fernandes | **Standard** | R$ 20,00 |
+| **6** | Pedro Gonçalves | **Core** | R$ 4,00 |
+| **7** | Felipe Costa | **Standard** | R$ 28,00 |
+
+*Essa validação cruzada garantiu que o Dashboard final refletisse a realidade do negócio, e não apenas uma percepção visual inicial.*
 
 ## 📊 Funcionalidades do Dashboard (V6)
 
