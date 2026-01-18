@@ -11,6 +11,7 @@ Este projeto foi desenvolvido como parte do bootcamp **Santander 2025 - Ciência
 Meu dashboard exibe um relatório executivo com design "Dark/Cyberpunk", analisando métricas de **Faturamento**, **Volume de Assinantes** e **Tendências Temporais**.
 
 ---
+![dashboard-cyberpunk](/assets/dashboard-cyberpunk.png)
 
 ## 💡 Estudo de Caso: A Jornada de Otimização
 
